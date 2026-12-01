@@ -37,5 +37,18 @@
             "14d1bf1d-6fbd-43a9-a35e-21fe30e0f4fe": "2cd67b3c-1c39-402b-a70b-b6ed62e0d34f",
             "994cd393-6d04-45fc-994b-8f1dba6d3378": "84f99f38-0392-47b7-a4cf-c4e327fd7aa7"
         }
+    },
+    {
+        "id": "3e834e18-1d53-4dcd-a2fc-158b93dba9d4",
+        "name": "Content types",
+        "remoteBaseUrl": "https://github.com/SmartManager7/smart-manager-remote-storage",
+        "remotePath": "packs/labels/c70b4796-d7ab-4b55-8dcd-c4aeb387f645.zip",
+        "version": "abc1a4ab-cc67-43aa-aa4a-80123492871e",
+        "remoteDependencies": null,
+        "itemsVersions": {
+            "782996b5-7ad8-4d2b-8c16-5d07c4d04b25": "ce53fdff-2c92-49fc-8c5c-daa042eb8e48",
+            "f4d4252f-e5c1-490e-9ade-90c85614411a": "d9aa1e8c-cdbe-4f69-be9b-e5354dd9f535",
+            "eb2c2743-a3de-4bdd-944f-b3882fa600cb": "9f1ff3bd-deaf-407a-ae43-260ce1bc8dff"
+        }
     }
 ]
