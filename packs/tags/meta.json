@@ -142,5 +142,30 @@
             "GE14": "ff736326-e91d-446d-9f99-9b9fc1a57d9a",
             "GE15": "b21e673e-ab83-4b63-a698-f358cac3bba3"
         }
+    },
+    {
+        "id": "72391144-2035-4829-a677-e25c3324a9dc",
+        "name": "Manga types",
+        "remoteBaseUrl": "https://github.com/SmartManager7/smart-manager-remote-storage",
+        "remotePath": "packs/tags/b4f87ee7-379d-4818-af1a-b1923365b496.zip",
+        "version": "f0aa875a-2778-4333-8315-f3f377f31cb1",
+        "itemsVersions": {
+            "MT1": "fbeecda9-a215-42a1-9968-7769012a3c25",
+            "MT2": "7fe6279d-1a96-4443-b2b3-d318cb10ec98",
+            "MT3": "097038f7-d57f-45f5-a3e4-e520e3bb58ab",
+            "MT4": "dfed902c-15e7-4609-a8d4-c89b9d18cd15",
+            "MT5": "39d4617b-cd92-4cde-a712-ac11be157271",
+            "MT6": "81ba5497-5200-4535-bba2-293d1452872a",
+            "MT7": "82272053-8a0e-47ad-befd-ca89c02f7db9",
+            "MT8": "e71314cb-ab9c-4661-ad32-37ff0fbc9c3b",
+            "MT9": "31e60886-f9a3-4ff4-84e4-8d72561d4d82",
+            "MT10": "8e61b097-63cd-4e24-8df0-dcf549fde9ce",
+            "MT11": "95dfcc71-5bcd-47bf-9eca-c143acd04abb",
+            "MT12": "4a5b5c2f-28f0-4813-b5ce-dfbfb587b3f8",
+            "MT13": "ce091131-762d-414c-bbd7-554b7fab1905",
+            "MT14": "0d80cf13-e63a-4743-ac97-4854c1fd6dac",
+            "MT15": "c957bf69-3906-4129-9e66-a15f32f82eae",
+            "MT16": "2ee67e5d-06e0-48db-8703-e987171f3098"
+        }
     }
 ]
