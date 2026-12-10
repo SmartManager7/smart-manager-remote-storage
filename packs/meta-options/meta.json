@@ -45,7 +45,7 @@
         "name": "Games",
         "remoteBaseUrl": "https://github.com/SmartManager7/smart-manager-remote-storage",
         "remotePath": "packs/meta-options/a0bfd4d7-aa78-42a8-b232-d849d003a453.zip",
-        "version": "85081ce2-c51f-495a-82a3-17e4733c31af",
+        "version": "be8fc2bb-8bcb-4d8a-87f6-f94d1c249e38",
         "remoteDependencies": {
             "dataBuckets": [
                 {
