@@ -4,7 +4,7 @@
         "name": "Common",
         "remoteBaseUrl": "https://github.com/SmartManager7/smart-manager-remote-storage",
         "remotePath": "packs/meta-options/5d33f447-2fea-45ff-a122-a68f0bcddb97.zip",
-        "version": "67d63156-b74a-4e89-b911-5315e4753bc5",
+        "version": "a5390437-b4f4-4b9e-8188-39891bf960e3",
         "remoteDependencies": {
             "dataBuckets": [
                 {
@@ -25,7 +25,8 @@
             "b608bbf0-418f-44ef-9e91-30974a8d4b63": "ae311f75-a75b-4bcb-af2d-29bdb147cf7c",
             "472ac889-d408-4298-a5a8-70aa9959225b": "88182f2a-bf60-43f9-aa3e-4fd3258ab8a0",
             "4662262f-c7ee-407b-bbe9-01f17b92b4d7": "0fbafbd2-c70e-4660-b1c7-ec057e8ec164",
-            "80ee6485-9819-4d82-abfc-991a558663d7": "ff94ca9e-6d5f-4698-9d07-16a4eda08d0c"
+            "80ee6485-9819-4d82-abfc-991a558663d7": "ff94ca9e-6d5f-4698-9d07-16a4eda08d0c",
+            "cc254bd2-798f-483d-88a3-1192a2c53c83": "88061cc2-8e8c-4247-b8b8-38e3c7d280c8"
         }
     },
     {
